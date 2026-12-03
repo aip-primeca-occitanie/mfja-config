@@ -51,6 +51,7 @@
     pkgs.cmake
     pkgs.firefox
     pkgs.prek
+    pkgs.python
     pkgs.uv
     pkgs.vim
   ];
